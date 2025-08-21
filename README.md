@@ -5018,6 +5018,27 @@ General purpose, Personal assistant, Business intelligence, Productivity
 </details>
 
 
+## [QueryGPT](https://github.com/MKY508/QueryGPT)
+AI Data Analysis Agent with Chinese natural language support
+
+<details>
+
+### Category
+Data analysis, Business intelligence, Build your own
+
+### Description
+- AI Data Analysis Agent based on OpenInterpreter for querying databases using Chinese natural language
+- Full Agent capabilities: autonomous data structure exploration, multi-round reasoning validation
+- Chain-of-Thought transparent reasoning process with intelligent visualization
+- Native support for Chinese business terminology (环比, 同比, 留存率, 复购率, etc.)
+- Supports multiple LLM models including GPT, Claude, Gemini, and local models
+- Low-code solution enabling non-technical users to perform complex data analysis
+
+### Links
+- [GitHub](https://github.com/MKY508/QueryGPT)
+
+</details>
+
 ## [Questflow](https://questflow.ai)
 Marketplace for autonomous AI workers with no-code
 
