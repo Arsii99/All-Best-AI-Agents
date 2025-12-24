@@ -139,6 +139,32 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
+## [AgentField](https://github.com/Agent-Field/agentfield)
+Open-source infrastructure for AI backends. Kubernetes for orchestration, Okta for identity.
+
+<details>
+
+<summary>Details</summary>
+
+### Category
+Multi-agent, Build your own, Infrastructure
+
+### Description
+- Production infrastructure for autonomous agents—not a framework, but a complete backend
+- W3C DIDs give every agent a cryptographic identity; Verifiable Credentials create tamper-proof audit trails
+- Guided autonomy: agents reason freely within policy boundaries you define
+- Async-native execution for workflows running minutes to days (not Lambda-style timeouts)
+- Cross-agent discovery and RPC without pre-federation or shared IdPs
+- Built-in memory fabric with vector search—no Redis/Kafka/custom wiring needed
+
+### Links
+- [Website](https://agentfield.ai)
+- [GitHub](https://github.com/Agent-Field/agentfield)
+- [Blog: The AI Backend](https://agentfield.ai/blog/posts/ai-backend)
+- [Blog: IAM for AI](https://agentfield.ai/blog/posts/iam-ai-backends)
+
+</details>
+
 ## [AgentGPT](https://agentgpt.reworkd.ai/)
 Browser-based no-code version of AutoGPT
 <details>
